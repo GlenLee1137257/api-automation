@@ -1,0 +1,41 @@
+# API Automation Testing Framework Requirements
+
+# HTTP请求库
+requests==2.31.0
+
+# MySQL数据库驱动（可选，用于数据库验证）
+PyMySQL==1.1.0
+
+# Pytest核心库
+pytest==7.4.3
+
+# Pytest HTML报告
+pytest-html==4.1.1
+
+# Pytest Allure报告（可选）
+allure-pytest==2.13.2
+
+# Pytest 并行执行（可选）
+pytest-xdist==3.5.0
+
+# Pytest 失败重跑（可选）
+pytest-rerunfailures==13.0
+
+# YAML文件解析（用于配置文件）
+PyYAML==6.0.1
+
+# JSON Schema验证（用于接口响应验证）
+jsonschema==4.20.0
+
+# 数据伪造库（用于生成测试数据）
+Faker==22.0.0
+
+# Excel读取（可选，用于数据驱动）
+openpyxl==3.1.2
+
+# 日志增强
+colorlog==6.8.0
+
+# 环境变量管理
+python-dotenv==1.0.0
+
